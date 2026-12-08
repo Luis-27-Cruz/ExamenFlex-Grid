@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .contenedor1 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+            grid-template-areas: "celda1 celda1 celda1 celda1 celda2 celda2 celda2 celda2"
+                                 "celda3 celda3 celda3 celda3 celda4 celda4 celda4 celda4"
+                                 "celda3 celda3 celda3 celda3 celda4 celda4 celda4 celda4"
+                                 "celda3 celda3 celda3 celda3 celda5 celda5 celda5 celda5"
+                                 "celda3 celda3 celda3 celda3 celda6 celda6 celda7 celda7" ;
+            width: 100%;   
+            height: 250px;      
+            gap: 2px;    
+              
+        }
+        .celda1 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50px;
+        }
+         .celda2 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50px;
+
+        }
+         .celda3 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+         .celda4 {
+            padding: 10px;
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .anidado {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-areas:  "lista1 lista1 lista1 lista1"
+                                  "lista2 lista2 lista3 lista3"
+                                  "lista4 lista4 lista5 lista5";
+            height: 150px;
+            width: 150px;
+            gap:3px
+
+        }
+        .lista1{
+            background-color: lightseagreen;
+            color: black;
+            grid-area: lista1;
+            display: flex;
+            justify-content: center;
+            align-items: center;      
+        }
+         .lista2{
+            background-color: lightseagreen;
+            color: black;
+            grid-area: lista2;
+            display: flex;
+            justify-content: center;
+            align-items: center;}
+          .lista3{
+            background-color: lightseagreen;
+            color: black;
+            grid-area: lista3;
+            display: flex;
+            justify-content: center;
+            align-items: center;}
+           .lista4{
+            background-color: lightseagreen;
+            color: black;
+            grid-area: lista4;
+            display: flex;
+            justify-content: center;
+            align-items: center;}
+            .lista5{
+            background-color: lightseagreen;
+            color: black;
+            grid-area: lista5;
+            display: flex;
+            justify-content: center;
+            align-items: center;}
+
+
+
+         .celda5 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 30px;
+
+        }
+         .celda6 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 30px;
+
+        }
+         .celda7 {
+            background-color: goldenrod;
+            color: white;
+            grid-area: celda7;
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class = "contenedor1">
+        <div class = "celda1">celda 1</div>
+        <div class = "celda2">celda 2</div>
+        <div class = "celda3">celda 3</div>
+        <div class = "celda4">
+            <div class = "anidado">
+                <div class = "lista1">Grid Anidado</div>
+                <div class = "lista2">Lista 2</div>
+                <div class = "lista3">Lista 3</div>
+                <div class = "lista4">Lista 4</div>
+                <div class = "lista5">Lista 5</div>
+            </div>
+        </div>
+
+
+        <div class = "celda5">celda 5</div>
+        <div class = "celda6">celda 6</div>
+        <div class = "celda7">celda 7</div>
+        
+    </div>
+</body>
+</html>
